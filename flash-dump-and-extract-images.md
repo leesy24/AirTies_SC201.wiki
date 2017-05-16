@@ -1,7 +1,13 @@
 ## Install and configure tftp server on Linux host
+
 @ ex. 192.168.10.22
+
+```
 $ sudo apt-get install tfpt-hpa
-https://help.ubuntu.com/community/TFTP
+```
+
+참고: https://help.ubuntu.com/community/TFTP
+
 
 ## Connect Serial terminal
 
